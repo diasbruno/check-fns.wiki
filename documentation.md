@@ -37,11 +37,11 @@ where
 ## example
 
 ```js
-> const greaterThanOne = T(b => b >= 1, 'greater than one');
-> const lessThanOne = T(b => b <= 1, 'less than one');
+> const greaterThanOne = T(b => b >= 1, 'less than one');
+> const lessThanOne = T(b => b <= 1, 'greater than one');
 
 > greaterThanOne(0)
-// { msg: 'greater than one', result: false } 
+// { msg: 'less than one', result: false } 
 
 > greaterThanOne(2, 'ok')
 // { msg: 'ok', result: true} 
