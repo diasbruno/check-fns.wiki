@@ -23,7 +23,7 @@ ifFail    = (checker: T, emsg: String) => Checker;
 all       = (...args: [T]) => Checker;
 or        = (...args: [T]) => Checker;
 object    = (obj: Object[string, T]) => Checker;
-ordobject = (arr: [key: String, checker: Checker, ...args]) => Checker;
+ordobject = (arr: [key: String, checker: T, ...args]) => Checker;
 ```
 
 where 
