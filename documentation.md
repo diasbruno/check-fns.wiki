@@ -22,7 +22,7 @@ all other validation and combinators:
 ifFail    = (checker: T, emsg: String) => Checker;
 all       = (...args: [T]) => Checker;
 or        = (...args: [T]) => Checker;
-object    = (obj: Object[string, T]) => Checker;
+object    = (obj: Object[String, T]) => Checker;
 ordobject = (arr: [key: String, checker: T, ...args]) => Checker;
 ```
 
