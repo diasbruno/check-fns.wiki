@@ -11,15 +11,15 @@ all checkers have the following api:
 basic validation:
 
 ```ts
-Checker = (b: any, smsg: String, merge: Function);
+Checker = (b: any, smsg: any, merge: Function);
 
-T = (f: Function, msg: String) => Checker;
+T = (f: Function, msg: any) => Checker;
 ```
 
 all other validation and combinators:
 
 ```ts
-ifFail    = (checker: T, emsg: String) => Checker;
+ifFail    = (checker: T, emsg: any) => Checker;
 all       = (...args: [T]) => Checker;
 or        = (...args: [T]) => Checker;
 object    = (obj: Object[String, T]) => Checker;
@@ -29,9 +29,9 @@ ordobject = (arr: [key: String, checker: T, ...args]) => Checker;
 where 
 
 - `f` is a simple function or a checker
-- `msg` is a string for the error message
+- `msg` can be anything for the error message
 - `b` is any value to be tested
-- `smsg` is a string for the success message
+- `smsg` can be anything for the success message
 - `merge` is a function that knows how to combine the results
 
 ## example
